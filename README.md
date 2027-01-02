@@ -1,4 +1,19 @@
-# PadLink Universal
+# PadLink for Windows
+
+Choose the edition that matches where your controller is connected. Both work on 64-bit Windows and support English, Ukrainian and Russian.
+
+| Your setup | Download |
+| --- | --- |
+| Controller connected directly to the gaming PC over Bluetooth or USB | [PadLink Local 1.2.0](https://github.com/gusev31/PadLink/releases/download/local-v1.2.0/PadLink-Local-Windows-x64.zip) |
+| Controller connected to a second Windows computer on your network | [PadLink Universal 1.1.0](https://github.com/gusev31/PadLink/releases/download/v1.1.0/PadLink-Windows-x64.zip) |
+
+## PadLink Local
+
+Extract the ZIP, connect your DualShock 4 and run **PadLink-Local.exe**. Check the estimated battery percentage in the tray, watch live input in the overlay, customize the light bar or use the touchpad as a mouse. Open the controller test to measure stick drift for ten seconds.
+
+Direct mode works without a virtual driver. To apply dead zones in games, install [ViGEmBus](https://github.com/nefarius/ViGEmBus/releases), enable emulation in Settings and select the virtual controller in your game. Other XInput devices support basic input display. [Local setup and compatibility](https://github.com/gusev31/PadLink/releases/tag/local-v1.2.0)
+
+## PadLink Universal
 
 **Use a Bluetooth gamepad on a gaming PC without Bluetooth.** Pair the controller with a spare Windows laptop. PadLink sends the inputs over your local network while the gaming PC runs the game. Even an older laptop can act as the sender.
 
